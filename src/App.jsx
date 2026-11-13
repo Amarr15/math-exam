@@ -206,7 +206,7 @@ export default function App() {
     const result = {
       score: earnedPoints,
       totalQuestions: totalPoints, // Total points e.g. 27
-      rawQuestionsCount: questions.length, // 22 questions
+      rawQuestionsCount: questions.length, // 15 questions
       percentage,
       correctCount: earnedPoints,
       wrongCount,

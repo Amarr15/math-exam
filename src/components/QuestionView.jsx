@@ -74,7 +74,7 @@ export default function QuestionView({
           </h3>
         )}
 
-        {/* Question Image (for Math Exam 22 questions) */}
+        {/* Question Image */}
         {question.image && (
           <div className="question-image-container">
             <div 
@@ -96,7 +96,7 @@ export default function QuestionView({
           </div>
         )}
 
-        {/* Render Sub-questions (e.g. Question 20 has 5 parts, Question 22 has 2 parts) */}
+        {/* Render sub-questions when present */}
         {question.hasSubQuestions ? (
           <div className="sub-questions-container">
             <div className="options-selection-title" style={{ color: '#818cf8', fontSize: '1.05rem', marginBottom: '1rem' }}>

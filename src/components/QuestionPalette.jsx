@@ -56,7 +56,7 @@ export default function QuestionPalette({
           </div>
         </div>
 
-        {/* 1..25 Matrix */}
+        {/* 1..15 Matrix */}
         <div className="questions-matrix">
           {Array.from({ length: totalQuestions }).map((_, idx) => {
             const qNum = idx + 1;
