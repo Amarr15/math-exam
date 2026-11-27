@@ -8,13 +8,13 @@ import ExamResultView from './components/ExamResultView';
 import { EXAM_CONFIG, INITIAL_QUESTIONS } from './data/questions';
 
 const STORAGE_KEYS = {
-  STATUS: 'math_exam_status_v2',
-  STUDENT: 'math_exam_student_v2',
-  END_TIME: 'math_exam_end_time_v2',
-  START_TIME: 'math_exam_start_time_v2',
-  ANSWERS: 'math_exam_answers_v2',
-  FLAGS: 'math_exam_flags_v2',
-  RESULT: 'math_exam_result_v2'
+  STATUS: 'math_exam_status_integration_v1',
+  STUDENT: 'math_exam_student_integration_v1',
+  END_TIME: 'math_exam_end_time_integration_v1',
+  START_TIME: 'math_exam_start_time_integration_v1',
+  ANSWERS: 'math_exam_answers_integration_v1',
+  FLAGS: 'math_exam_flags_integration_v1',
+  RESULT: 'math_exam_result_integration_v1'
 };
 
 export default function App() {
@@ -32,6 +32,12 @@ export default function App() {
   // Initialize and check persistent storage
   useEffect(() => {
     try {
+      // Clear past exams storage keys so that students/users get a fresh start
+      [
+        'math_exam_status_v1', 'math_exam_student_v1', 'math_exam_end_time_v1', 'math_exam_start_time_v1', 'math_exam_answers_v1', 'math_exam_flags_v1', 'math_exam_result_v1',
+        'math_exam_status_v2', 'math_exam_student_v2', 'math_exam_end_time_v2', 'math_exam_start_time_v2', 'math_exam_answers_v2', 'math_exam_flags_v2', 'math_exam_result_v2'
+      ].forEach((key) => localStorage.removeItem(key));
+
       const savedStatus = localStorage.getItem(STORAGE_KEYS.STATUS);
       const savedStudent = localStorage.getItem(STORAGE_KEYS.STUDENT);
       const savedResult = localStorage.getItem(STORAGE_KEYS.RESULT);

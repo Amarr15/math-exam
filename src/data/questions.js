@@ -1,26 +1,27 @@
 // بنك أسئلة امتحان الرياضيات المصورة
 
-import question1_24 from "../../1-24.png";
-import question1_30 from "../../1-30.png";
-import question1_31 from "../../1-31.png";
-import question1_38 from "../../1-38.png";
-import question1_41 from "../../1-41.png";
-import question2_2 from "../../2-2.png";
-import question2_7 from "../../2-7.png";
-import question2_14 from "../../2-14.png";
-import question2_49 from "../../2-49.png";
-import question2_50 from "../../2-50.png";
-import question2_52 from "../../2-52.png";
-import question2_53 from "../../2-53.png";
-import question3_28 from "../../3-28.png";
-import question3_32 from "../../3-32.png";
-import question4_12 from "../../4-12.png";
-import question4_21 from "../../4-21.png";
+import q_2_21 from "../../2-21.png";
+import q_1_14 from "../../1-14.png";
+import q_4_12 from "../../4-12.png";
+import q_2_8 from "../../2-8.png";
+import q_1_2 from "../../1-2.png";
+import q_3_13 from "../../3-13.png";
+import q_4_26 from "../../4-26.png";
+import q_1_18 from "../../1-18.png";
+import q_2_14 from "../../2-14.png";
+import q_4_2 from "../../4-2.png";
+import q_3_11 from "../../3-11.png";
+import q_1_13 from "../../1-13.png";
+import q_4_10 from "../../4-10.png";
+import q_2_28 from "../../2-28.png";
+import q_1_11 from "../../1-11.png";
+import q_4_24 from "../../4-24.png";
+import q_4_3 from "../../4-3.png";
 
 export const EXAM_CONFIG = {
-  title: "امتحان الرياضيات (هندسه)",
+  title: "امتحان الرياضيات (تكامل)",
   subject: "الصف الثالث الثانوي - النماذج الاسترشادية",
-  totalQuestions: 16,
+  totalQuestions: 17,
   durationMinutes: 60,
   passingScorePercent: 50,
   maxAttempts: 1,
@@ -37,119 +38,138 @@ const DEFAULT_OPTIONS = [
 export const INITIAL_QUESTIONS = [
   {
     id: 1,
-    topic: "هندسه",
-    image: question1_24,
+    topic: "تكامل",
+    imageName: "2-21.png",
+    image: q_2_21,
     options: DEFAULT_OPTIONS,
     correctAnswer: "ب"
   },
   {
     id: 2,
-    topic: "هندسه",
-    image: question1_30,
+    topic: "تكامل",
+    imageName: "1-14.png",
+    image: q_1_14,
     options: DEFAULT_OPTIONS,
     correctAnswer: "ج"
   },
   {
     id: 3,
-    topic: "هندسه",
-    image: question1_31,
+    topic: "تكامل",
+    imageName: "4-12.png",
+    image: q_4_12,
     options: DEFAULT_OPTIONS,
     correctAnswer: "ج"
   },
   {
     id: 4,
-    topic: "هندسه",
-    image: question1_38,
+    topic: "تكامل",
+    imageName: "2-8.png",
+    image: q_2_8,
     options: DEFAULT_OPTIONS,
-    correctAnswer: "ب"
+    correctAnswer: "د"
   },
   {
     id: 5,
-    topic: "هندسه",
-    image: question1_41,
+    topic: "تكامل",
+    imageName: "1-2.png",
+    image: q_1_2,
     options: DEFAULT_OPTIONS,
-    hasSubQuestions: true,
-    subQuestions: [
-      { subId: "أولا", title: "أولاً", options: DEFAULT_OPTIONS, correctAnswer: "ب" },
-      { subId: "ثانيا", title: "ثانياً", options: DEFAULT_OPTIONS, correctAnswer: "د" },
-      { subId: "ثالثا", title: "ثالثاً", options: DEFAULT_OPTIONS, correctAnswer: "ب" }
-    ]
+    correctAnswer: "د"
   },
   {
     id: 6,
-    topic: "هندسه",
-    image: question2_2,
+    topic: "تكامل",
+    imageName: "3-13.png",
+    image: q_3_13,
     options: DEFAULT_OPTIONS,
     correctAnswer: "ج"
   },
   {
     id: 7,
-    topic: "هندسه",
-    image: question2_7,
-    options: DEFAULT_OPTIONS,
-    correctAnswer: "أ"
-  },
-  {
-    id: 8,
-    topic: "هندسه",
-    image: question2_14,
+    topic: "تكامل",
+    imageName: "4-26.png",
+    image: q_4_26,
     options: DEFAULT_OPTIONS,
     correctAnswer: "د"
   },
   {
-    id: 9,
-    topic: "هندسه",
-    image: question2_49,
+    id: 8,
+    topic: "تكامل",
+    imageName: "1-18.png",
+    image: q_1_18,
     options: DEFAULT_OPTIONS,
     correctAnswer: "ج"
   },
   {
-    id: 10,
-    topic: "هندسه",
-    image: question2_50,
-    options: DEFAULT_OPTIONS,
-    correctAnswer: "ب"
-  },
-  {
-    id: 11,
-    topic: "هندسه",
-    image: question2_52,
+    id: 9,
+    topic: "تكامل",
+    imageName: "2-14.png",
+    image: q_2_14,
     options: DEFAULT_OPTIONS,
     correctAnswer: "أ"
   },
   {
-    id: 12,
-    topic: "هندسه",
-    image: question2_53,
+    id: 10,
+    topic: "تكامل",
+    imageName: "4-2.png",
+    image: q_4_2,
     options: DEFAULT_OPTIONS,
     correctAnswer: "د"
+  },
+  {
+    id: 11,
+    topic: "تكامل",
+    imageName: "3-11.png",
+    image: q_3_11,
+    options: DEFAULT_OPTIONS,
+    correctAnswer: "ب"
+  },
+  {
+    id: 12,
+    topic: "تكامل",
+    imageName: "1-13.png",
+    image: q_1_13,
+    options: DEFAULT_OPTIONS,
+    correctAnswer: "ج"
   },
   {
     id: 13,
-    topic: "هندسه",
-    image: question3_28,
+    topic: "تكامل",
+    imageName: "4-10.png",
+    image: q_4_10,
     options: DEFAULT_OPTIONS,
-    correctAnswer: "ب"
+    correctAnswer: "أ"
   },
   {
     id: 14,
-    topic: "هندسه",
-    image: question3_32,
+    topic: "تكامل",
+    imageName: "2-28.png",
+    image: q_2_28,
     options: DEFAULT_OPTIONS,
-    correctAnswer: "ب"
+    correctAnswer: "أ"
   },
   {
     id: 15,
-    topic: "هندسه",
-    image: question4_12,
+    topic: "تكامل",
+    imageName: "1-11.png",
+    image: q_1_11,
+    options: DEFAULT_OPTIONS,
+    correctAnswer: "ج"
+  },
+  {
+    id: 16,
+    topic: "تكامل",
+    imageName: "4-24.png",
+    image: q_4_24,
     options: DEFAULT_OPTIONS,
     correctAnswer: "د"
   },
   {
-    id: 16,
-    topic: "هندسه",
-    image: question4_21,
+    id: 17,
+    topic: "تكامل",
+    imageName: "4-3.png",
+    image: q_4_3,
     options: DEFAULT_OPTIONS,
-    correctAnswer: "ب"
+    correctAnswer: "أ"
   }
 ];
